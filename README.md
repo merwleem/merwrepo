@@ -13,6 +13,10 @@ https://merwleem.github.io/merwrepo/
 
 ## Сейчас в репозитории
 
+- **[flowly 2.19.3 · Legacy · iOS 6–10](https://merwleem.github.io/merwrepo/ru.merwleem.flowly.legacy_2.19.3-2_iphoneos-arm.deb)** — Rootful · armv7 и arm64. Смотрите экран ПК на старом iPhone или iPad по Wi-Fi или USB.
+- **[flowly 2.19.3 · iOS 10+ · Rootful](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.3-2_iphoneos-arm.deb)** — Только 64-битные устройства. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
+- **[flowly 2.19.3 · iOS 15+ · Rootless](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.3-2_iphoneos-arm64.deb)** — arm64 · установка в /var/jb. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
+
 - **iOS13 Volume HUD** 1.9.5 — rootful iOS 12, MobileSubstrate, PreferenceLoader, arm64 (A7–A11). [Deb](https://merwleem.github.io/merwrepo/com.local.ios13volumehud_1.9.5_iphoneos-arm.deb).
   Исправлена видимость HUD при удержании кнопки; мягче свайп; заливка без пробега с нуля; кнопка сброса X/Y/длины.
 
@@ -22,4 +26,4 @@ https://merwleem.github.io/merwrepo/
 - `Release` — MD5/SHA1/SHA256 контрольные суммы;
 - `com.local.ios13volumehud_1.9.5_iphoneos-arm.deb` — пакет.
 
-Пакеты собраны с meow by sqmrak, https://github.com/sqmrak/meow.
+iOS13 Volume HUD собран с meow by sqmrak, https://github.com/sqmrak/meow.

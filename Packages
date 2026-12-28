@@ -13,3 +13,73 @@ MD5sum: 96f074e532ab161ac459e1996d44bc15
 SHA1: 60d5efd533a4991a869b94d93e43cf2886696fee
 SHA256: 32c9540af52bee05d29bee07976d50f9a51b40492df7fde94811cf07aa3e2d45
 Description: iOS 13 style volume HUD for iOS 12 (arm64)
+
+Package: ru.merwleem.flowly.legacy
+Name: flowly 2.19.3 · Legacy · iOS 6–10
+Version: 2.19.3-2
+Architecture: iphoneos-arm
+Maintainer: merwleem
+Author: merwleem
+Section: Multimedia
+Depends: firmware (>= 6.0), firmware (<< 11.0)
+Installed-Size: 6024
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.3.png
+Homepage: https://github.com/merwleem/flowly
+Filename: ./ru.merwleem.flowly.legacy_2.19.3-2_iphoneos-arm.deb
+Size: 2736758
+MD5sum: 02d2acd5e4f79ec0d05e21e241fd5c4a
+SHA1: 91b132287a910003908bfc4114f1911bd5befb45
+SHA256: 604271fa656131663e40101263cc9726b6d4d1352cadf1ac5c9b1fb7b4ca3ec2
+Description: Смотрите экран ПК на старом iPhone или iPad по Wi-Fi или USB.
+ Rootful · armv7 и arm64
+ .
+ На iPad 3 доступен облегчённый режим второго монитора для Windows. Эта версия только принимает изображение.
+ Для второго монитора в Windows нужен Virtual Display Driver.
+ Журнал сбоев можно выгрузить из настроек в формате .txt.
+
+Package: ru.merwleem.flowly
+Name: flowly 2.19.3 · iOS 10+ · Rootful
+Version: 2.19.3-2
+Architecture: iphoneos-arm
+Maintainer: merwleem
+Author: merwleem
+Section: Multimedia
+Depends: firmware (>= 10.0)
+Installed-Size: 6974
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.3.png
+Homepage: https://github.com/merwleem/flowly
+Filename: ./ru.merwleem.flowly_2.19.3-2_iphoneos-arm.deb
+Size: 2872282
+MD5sum: b393e6a54cc4364ccfc0d6344cf65bbe
+SHA1: e70f0bece01ebf36f4a8e221b576750cf6863f80
+SHA256: abb2698af5ef60e62c2ae97490538ea244765bb55036b6775713268c87a5a09a
+Description: Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
+ Только 64-битные устройства
+ .
+ Подключение по Wi-Fi или USB. Можно использовать iPad как второй монитор. Для 32-битных устройств с iOS 10 выберите Legacy.
+ Для второго монитора в Windows нужен Virtual Display Driver.
+ Журнал сбоев можно выгрузить из настроек в формате .txt.
+
+Package: ru.merwleem.flowly
+Name: flowly 2.19.3 · iOS 15+ · Rootless
+Version: 2.19.3-2
+Architecture: iphoneos-arm64
+Maintainer: merwleem
+Author: merwleem
+Section: Multimedia
+Depends: firmware (>= 15.0)
+Installed-Size: 6976
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.3.png
+Homepage: https://github.com/merwleem/flowly
+Filename: ./ru.merwleem.flowly_2.19.3-2_iphoneos-arm64.deb
+Size: 2872338
+MD5sum: 650751becc24ad08eb33609259e3f604
+SHA1: 914178cb88b2b844d19b93dc3654bb865afc542e
+SHA256: 1295b0a8d6a6ffbeb2f3c7f482b158e41826fbb8410749cc6c1ee2f8d57bfab6
+Description: Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
+ arm64 · установка в /var/jb
+ .
+ Для iPhone и iPad с rootless-джейлбрейком. Поддерживает показ экрана в обе стороны и трекпад для управления ПК.
+ Для второго монитора в Windows нужен Virtual Display Driver.
+ Журнал сбоев можно выгрузить из настроек в формате .txt.
+
