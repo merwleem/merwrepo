@@ -15,71 +15,71 @@ SHA256: 32c9540af52bee05d29bee07976d50f9a51b40492df7fde94811cf07aa3e2d45
 Description: iOS 13 style volume HUD for iOS 12 (arm64)
 
 Package: ru.merwleem.flowly.legacy
-Name: flowly 2.19.3 · Legacy · iOS 6–10
-Version: 2.19.3-2
+Name: flowly 2.19.4 · Legacy · iOS 6–10
+Version: 2.19.4-2
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 6.0), firmware (<< 11.0)
-Installed-Size: 6024
-Icon: https://merwleem.github.io/merwrepo/flowly-2.19.3.png
+Installed-Size: 6377
+Icon: https://merwleem.github.io/merwrepo/flowly-legacy-2.19.4.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly.legacy_2.19.3-2_iphoneos-arm.deb
-Size: 2736758
-MD5sum: 02d2acd5e4f79ec0d05e21e241fd5c4a
-SHA1: 91b132287a910003908bfc4114f1911bd5befb45
-SHA256: 604271fa656131663e40101263cc9726b6d4d1352cadf1ac5c9b1fb7b4ca3ec2
-Description: Смотрите экран ПК на старом iPhone или iPad по Wi-Fi или USB.
+Filename: ./ru.merwleem.flowly.legacy_2.19.4-2_iphoneos-arm.deb
+Size: 3060996
+MD5sum: c5e3e6e202bbd2a547f0e3c7add5c989
+SHA1: 7e9e1fb241eb8b58198533020710c6a70e5214d2
+SHA256: 9dc68de989333a46142eac3e85243a999918c0171dcf8179ba3b75bb13cef2f4
+Description: Интерфейс в стиле iOS 6. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
  Rootful · armv7 и arm64
  .
- На iPad 3 доступен облегчённый режим второго монитора для Windows. Эта версия только принимает изображение.
+ На iPad 3 доступен облегчённый режим второго монитора для Windows. Legacy не передаёт собственный экран. Для старых iOS установите flowly 2.19.4 на Android.
  Для второго монитора в Windows нужен Virtual Display Driver.
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.3 · iOS 10+ · Rootful
-Version: 2.19.3-2
+Name: flowly 2.19.4 · iOS 10+ · Rootful
+Version: 2.19.4-2
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 10.0)
 Installed-Size: 6974
-Icon: https://merwleem.github.io/merwrepo/flowly-2.19.3.png
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.4.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.3-2_iphoneos-arm.deb
-Size: 2872282
-MD5sum: b393e6a54cc4364ccfc0d6344cf65bbe
-SHA1: e70f0bece01ebf36f4a8e221b576750cf6863f80
-SHA256: abb2698af5ef60e62c2ae97490538ea244765bb55036b6775713268c87a5a09a
+Filename: ./ru.merwleem.flowly_2.19.4-2_iphoneos-arm.deb
+Size: 2872540
+MD5sum: b9c1cd5cbf055a582b6e7eacb9ff48aa
+SHA1: cbeb2522f84292043c1ccf5b42a87e7d6438b1f5
+SHA256: 67a118969e5354f88be390371062c8b823940a6ebcf8f054bba60823d2a4e19c
 Description: Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
  Только 64-битные устройства
  .
- Подключение по Wi-Fi или USB. Можно использовать iPad как второй монитор. Для 32-битных устройств с iOS 10 выберите Legacy.
+ Касания для управления Android и показ с iPhone до 60 кадров/с. Для 32-битных устройств с iOS 10 выберите Legacy.
  Для второго монитора в Windows нужен Virtual Display Driver.
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.3 · iOS 15+ · Rootless
-Version: 2.19.3-2
+Name: flowly 2.19.4 · iOS 15+ · Rootless
+Version: 2.19.4-2
 Architecture: iphoneos-arm64
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 15.0)
 Installed-Size: 6976
-Icon: https://merwleem.github.io/merwrepo/flowly-2.19.3.png
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.4.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.3-2_iphoneos-arm64.deb
-Size: 2872338
-MD5sum: 650751becc24ad08eb33609259e3f604
-SHA1: 914178cb88b2b844d19b93dc3654bb865afc542e
-SHA256: 1295b0a8d6a6ffbeb2f3c7f482b158e41826fbb8410749cc6c1ee2f8d57bfab6
+Filename: ./ru.merwleem.flowly_2.19.4-2_iphoneos-arm64.deb
+Size: 2872552
+MD5sum: 9fcd8320749ec2a1875eca054ecfbb73
+SHA1: 8bc9ed244b0fc45e0a670bdb968eb2f9f96eb3ab
+SHA256: 8026613708670f424ca19f8b0384f8ba2d96bced247ce6ceb042d396f8a57bcc
 Description: Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
  arm64 · установка в /var/jb
  .
- Для iPhone и iPad с rootless-джейлбрейком. Поддерживает показ экрана в обе стороны и трекпад для управления ПК.
+ Для iPhone и iPad с rootless-джейлбрейком. Показ с iPhone до 60 кадров/с и управление Android касаниями.
  Для второго монитора в Windows нужен Virtual Display Driver.
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
