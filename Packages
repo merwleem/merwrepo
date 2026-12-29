@@ -38,8 +38,8 @@ Description: Стиль iOS 6, 10 пар устройств на главной 
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.8 · iOS 10+ · Rootful
-Version: 2.19.8-2
+Name: flowly 2.19.9 · iOS 10+ · Rootful
+Version: 2.19.9-2
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
@@ -48,21 +48,21 @@ Depends: firmware (>= 10.0)
 Installed-Size: 7108
 Icon: https://merwleem.github.io/merwrepo/flowly-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.8-2_iphoneos-arm.deb
-Size: 2957686
-MD5sum: b532dea52afd1fb5a3da8a360d3cba9b
-SHA1: 3ebf17e247bf22866d4f4efbe45096ee6476706f
-SHA256: b18007a4b5f0e91f04a0bdb1ee80ba00d3e4efed44a6e9d648a99d0cb4d0bb9f
-Description: В стиле iOS 6 снова работают переключатели. Теперь на них обозначения I и O. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
+Filename: ./ru.merwleem.flowly_2.19.9-2_iphoneos-arm.deb
+Size: 2960246
+MD5sum: 305b3094053b2fe1c44c26cd1b37ec0f
+SHA1: 6dc69d783da1916b66a5354d87ab8eb9c01114f5
+SHA256: e8fbe8d5cba9ae616a20ea0a134fb2e1bbdbaceea773445a08048c6a2eb5ab59
+Description: Управляйте iPhone или iPad без AssistiveTouch с Android, iOS или Windows. Нужен отдельный локальный VNC-сервер с паролем только на 127.0.0.1.
  Только 64-битные устройства
  .
- Касания для управления Android и показ с iPhone до 60 кадров/с. Для 32-битных устройств с iOS 10 выберите Legacy.
+ Включите управление до показа и подтвердите доступ на один сеанс. На 32-битных устройствах доступна только версия Legacy без передачи своего экрана.
  Для второго монитора в Windows нужен Virtual Display Driver.
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.8 · iOS 15+ · Rootless
-Version: 2.19.8-2
+Name: flowly 2.19.9 · iOS 15+ · Rootless
+Version: 2.19.9-2
 Architecture: iphoneos-arm64
 Maintainer: merwleem
 Author: merwleem
@@ -71,15 +71,15 @@ Depends: firmware (>= 15.0)
 Installed-Size: 7110
 Icon: https://merwleem.github.io/merwrepo/flowly-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.8-2_iphoneos-arm64.deb
-Size: 2957748
-MD5sum: d2bd38a55f8054b332b6115b88a93928
-SHA1: 29f68ceeb8701a008272107b3908e8e347b9f6c5
-SHA256: 9dbca26cafe86b8504840783412e4e8c02b4155ebe381de29d657349b2310f51
-Description: В стиле iOS 6 снова работают переключатели. Теперь на них обозначения I и O. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
+Filename: ./ru.merwleem.flowly_2.19.9-2_iphoneos-arm64.deb
+Size: 2960342
+MD5sum: 1df21b70e5019547f656ab923851e502
+SHA1: 546dcd8048aa88190e82c21019fc0e6ed163aa4c
+SHA256: 0565c9bb0d17654a6d77957f1fb58253ddda14842d18b29e1e6ebabd01a1b88c
+Description: Управляйте iPhone или iPad без AssistiveTouch с Android, iOS или Windows. Нужен отдельный локальный VNC-сервер с паролем только на 127.0.0.1.
  arm64 · установка в /var/jb
  .
- Для iPhone и iPad с rootless-джейлбрейком. Показ с iPhone до 60 кадров/с и управление Android касаниями.
+ Для rootless-джейлбрейка. Включите управление до показа и подтвердите доступ на один сеанс. Доступны нажатия, удержания и свайпы одним пальцем.
  Для второго монитора в Windows нужен Virtual Display Driver.
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
