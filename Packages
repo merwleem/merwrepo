@@ -38,8 +38,8 @@ Description: Стиль iOS 6, 10 пар устройств на главной 
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.7 · iOS 10+ · Rootful
-Version: 2.19.7-2
+Name: flowly 2.19.8 · iOS 10+ · Rootful
+Version: 2.19.8-2
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
@@ -48,12 +48,12 @@ Depends: firmware (>= 10.0)
 Installed-Size: 7108
 Icon: https://merwleem.github.io/merwrepo/flowly-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.7-2_iphoneos-arm.deb
-Size: 2956684
-MD5sum: 90ec3caa8f349c3f371bf968828b75f2
-SHA1: c5aba0584ef699b7155d2b49587b237e4dedefd8
-SHA256: 131578763738a698a9ffaa7423a1f6ceb32b6c101f4a4d503723f26d09b2528e
-Description: 10 пар устройств на главной и тумблеры в цвет темы iOS 6. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
+Filename: ./ru.merwleem.flowly_2.19.8-2_iphoneos-arm.deb
+Size: 2957686
+MD5sum: b532dea52afd1fb5a3da8a360d3cba9b
+SHA1: 3ebf17e247bf22866d4f4efbe45096ee6476706f
+SHA256: b18007a4b5f0e91f04a0bdb1ee80ba00d3e4efed44a6e9d648a99d0cb4d0bb9f
+Description: В стиле iOS 6 снова работают переключатели. Теперь на них обозначения I и O. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
  Только 64-битные устройства
  .
  Касания для управления Android и показ с iPhone до 60 кадров/с. Для 32-битных устройств с iOS 10 выберите Legacy.
@@ -61,8 +61,8 @@ Description: 10 пар устройств на главной и тумблер�
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.7 · iOS 15+ · Rootless
-Version: 2.19.7-2
+Name: flowly 2.19.8 · iOS 15+ · Rootless
+Version: 2.19.8-2
 Architecture: iphoneos-arm64
 Maintainer: merwleem
 Author: merwleem
@@ -71,12 +71,12 @@ Depends: firmware (>= 15.0)
 Installed-Size: 7110
 Icon: https://merwleem.github.io/merwrepo/flowly-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.7-2_iphoneos-arm64.deb
-Size: 2956680
-MD5sum: 54eab2ca54700bd17c7c05b8a66ef0d1
-SHA1: e650d3ca999b54617879fba0ac472d8eed2b543d
-SHA256: 473fa79e5eddc3aac975d8e101ada6d8648548ce94ebea28afbf9847f525efae
-Description: 10 пар устройств на главной и тумблеры в цвет темы iOS 6. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
+Filename: ./ru.merwleem.flowly_2.19.8-2_iphoneos-arm64.deb
+Size: 2957748
+MD5sum: d2bd38a55f8054b332b6115b88a93928
+SHA1: 29f68ceeb8701a008272107b3908e8e347b9f6c5
+SHA256: 9dbca26cafe86b8504840783412e4e8c02b4155ebe381de29d657349b2310f51
+Description: В стиле iOS 6 снова работают переключатели. Теперь на них обозначения I и O. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
  arm64 · установка в /var/jb
  .
  Для iPhone и iPad с rootless-джейлбрейком. Показ с iPhone до 60 кадров/с и управление Android касаниями.

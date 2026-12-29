@@ -14,8 +14,8 @@ https://merwleem.github.io/merwrepo/
 ## Сейчас в репозитории
 
 - **[flowly 2.19.7 · Legacy · iOS 6–10](https://merwleem.github.io/merwrepo/ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb)** — Rootful · armv7 и arm64. Стиль iOS 6, 10 пар устройств на главной и новые значки журнала. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
-- **[flowly 2.19.7 · iOS 10+ · Rootful](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.7-2_iphoneos-arm.deb)** — Только 64-битные устройства. 10 пар устройств на главной и тумблеры в цвет темы iOS 6. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
-- **[flowly 2.19.7 · iOS 15+ · Rootless](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.7-2_iphoneos-arm64.deb)** — arm64 · установка в /var/jb. 10 пар устройств на главной и тумблеры в цвет темы iOS 6. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
+- **[flowly 2.19.8 · iOS 10+ · Rootful](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.8-2_iphoneos-arm.deb)** — Только 64-битные устройства. В стиле iOS 6 снова работают переключатели. Теперь на них обозначения I и O. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
+- **[flowly 2.19.8 · iOS 15+ · Rootless](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.8-2_iphoneos-arm64.deb)** — arm64 · установка в /var/jb. В стиле iOS 6 снова работают переключатели. Теперь на них обозначения I и O. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
 
 - **iOS13 Volume HUD** 1.9.5 — rootful iOS 12, MobileSubstrate, PreferenceLoader, arm64 (A7–A11). [Deb](https://merwleem.github.io/merwrepo/com.local.ios13volumehud_1.9.5_iphoneos-arm.deb).
   Исправлена видимость HUD при удержании кнопки; мягче свайп; заливка без пробега с нуля; кнопка сброса X/Y/длины.
