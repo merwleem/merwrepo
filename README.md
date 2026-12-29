@@ -14,8 +14,8 @@ https://merwleem.github.io/merwrepo/
 ## Сейчас в репозитории
 
 - **[flowly 2.19.7 · Legacy · iOS 6–10](https://merwleem.github.io/merwrepo/ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb)** — Rootful · armv7 и arm64. Стиль iOS 6, 10 пар устройств на главной и новые значки журнала. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
-- **[flowly 2.19.9 · iOS 10+ · Rootful](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.9-2_iphoneos-arm.deb)** — Только 64-битные устройства. Управляйте iPhone или iPad без AssistiveTouch с Android, iOS или Windows. Нужен отдельный локальный VNC-сервер с паролем только на 127.0.0.1.
-- **[flowly 2.19.9 · iOS 15+ · Rootless](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.9-2_iphoneos-arm64.deb)** — arm64 · установка в /var/jb. Управляйте iPhone или iPad без AssistiveTouch с Android, iOS или Windows. Нужен отдельный локальный VNC-сервер с паролем только на 127.0.0.1.
+- **[flowly 2.19.10 · iOS 10+ · Rootful](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.10-2_iphoneos-arm.deb)** — Только 64-битные устройства. Прямые касания с Android, iOS и Windows без VNC и AssistiveTouch. Управление экспериментальное, нужен совместимый джейлбрейк. Доступ разрешается на один сеанс; системные касания на физическом устройстве пока не проверены.
+- **[flowly 2.19.10 · iOS 15+ · Rootless](https://merwleem.github.io/merwrepo/ru.merwleem.flowly_2.19.10-2_iphoneos-arm64.deb)** — arm64 · установка в /var/jb. Прямые касания с Android, iOS и Windows без VNC и AssistiveTouch. Управление экспериментальное, нужен совместимый джейлбрейк. Доступ разрешается на один сеанс; системные касания на физическом устройстве пока не проверены.
 
 - **iOS13 Volume HUD** 1.9.5 — rootful iOS 12, MobileSubstrate, PreferenceLoader, arm64 (A7–A11). [Deb](https://merwleem.github.io/merwrepo/com.local.ios13volumehud_1.9.5_iphoneos-arm.deb).
   Исправлена видимость HUD при удержании кнопки; мягче свайп; заливка без пробега с нуля; кнопка сброса X/Y/длины.
