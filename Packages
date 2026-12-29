@@ -15,22 +15,22 @@ SHA256: 32c9540af52bee05d29bee07976d50f9a51b40492df7fde94811cf07aa3e2d45
 Description: iOS 13 style volume HUD for iOS 12 (arm64)
 
 Package: ru.merwleem.flowly.legacy
-Name: flowly 2.19.6 · Legacy · iOS 6–10
-Version: 2.19.6-2
+Name: flowly 2.19.7 · Legacy · iOS 6–10
+Version: 2.19.7-2
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 6.0), firmware (<< 11.0)
-Installed-Size: 6411
-Icon: https://merwleem.github.io/merwrepo/flowly-legacy-2.19.6.png
+Installed-Size: 6412
+Icon: https://merwleem.github.io/merwrepo/flowly-legacy-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly.legacy_2.19.6-2_iphoneos-arm.deb
-Size: 3082154
-MD5sum: 84526303335cc82700553f76335d94f5
-SHA1: c16090c817f20b5a8e1e4d4d870939ae0675a84c
-SHA256: 42e77b9ee39f0bb97a790d77c5ea3ed69ae640532cdc5b238db252fe082d8e2e
-Description: Стиль iOS 6 с анимацией iPad и Mac. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
+Filename: ./ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb
+Size: 3082878
+MD5sum: c19a735bcaba85c4668032845a0abdd2
+SHA1: 2470cf29516d49caf90f79a96575a5cc59795b9a
+SHA256: d87520e22204076315fd391c3713753cf2a26e484bd6daf1bf75ed0cbf35f259
+Description: Стиль iOS 6, 10 пар устройств на главной и новые значки журнала. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
  Rootful · armv7 и arm64
  .
  На iPad 3 доступен облегчённый режим второго монитора для Windows. Legacy не передаёт собственный экран. Для старых iOS установите flowly 2.19.4 на Android.
@@ -38,22 +38,22 @@ Description: Стиль iOS 6 с анимацией iPad и Mac. Смотрит�
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.6 · iOS 10+ · Rootful
-Version: 2.19.6-2
+Name: flowly 2.19.7 · iOS 10+ · Rootful
+Version: 2.19.7-2
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 10.0)
-Installed-Size: 7071
-Icon: https://merwleem.github.io/merwrepo/flowly-2.19.6.png
+Installed-Size: 7108
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.6-2_iphoneos-arm.deb
-Size: 2950518
-MD5sum: 232ea3a6f24ba4ddaaaf668b1aa5470f
-SHA1: ade82633175ff348c8b05dc69be246ab14d8288d
-SHA256: 5b41b1b2997d13d2ee699abf973c0c690777f8413852b730548353ab96a4d2e4
-Description: Цвет фона и анимации подстраивается под выбранную тему. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
+Filename: ./ru.merwleem.flowly_2.19.7-2_iphoneos-arm.deb
+Size: 2956684
+MD5sum: 90ec3caa8f349c3f371bf968828b75f2
+SHA1: c5aba0584ef699b7155d2b49587b237e4dedefd8
+SHA256: 131578763738a698a9ffaa7423a1f6ceb32b6c101f4a4d503723f26d09b2528e
+Description: 10 пар устройств на главной и тумблеры в цвет темы iOS 6. Показывайте экран iPhone или iPad на ПК или смотрите рабочий стол на планшете.
  Только 64-битные устройства
  .
  Касания для управления Android и показ с iPhone до 60 кадров/с. Для 32-битных устройств с iOS 10 выберите Legacy.
@@ -61,22 +61,22 @@ Description: Цвет фона и анимации подстраивается 
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
 Package: ru.merwleem.flowly
-Name: flowly 2.19.6 · iOS 15+ · Rootless
-Version: 2.19.6-2
+Name: flowly 2.19.7 · iOS 15+ · Rootless
+Version: 2.19.7-2
 Architecture: iphoneos-arm64
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 15.0)
-Installed-Size: 7073
-Icon: https://merwleem.github.io/merwrepo/flowly-2.19.6.png
+Installed-Size: 7110
+Icon: https://merwleem.github.io/merwrepo/flowly-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly_2.19.6-2_iphoneos-arm64.deb
-Size: 2950600
-MD5sum: 012cd96636b3c9bfad97e3776403e34f
-SHA1: 5b5fc3a914490f91a1ebad07ca4f366cd820e1d2
-SHA256: aa37d12b088aec5f5e56c72f0047e7b9437b4a480d7870cb350a9063639a12b0
-Description: Настраиваемая тема с анимацией на главной. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
+Filename: ./ru.merwleem.flowly_2.19.7-2_iphoneos-arm64.deb
+Size: 2956680
+MD5sum: 54eab2ca54700bd17c7c05b8a66ef0d1
+SHA1: e650d3ca999b54617879fba0ac472d8eed2b543d
+SHA256: 473fa79e5eddc3aac975d8e101ada6d8648548ce94ebea28afbf9847f525efae
+Description: 10 пар устройств на главной и тумблеры в цвет темы iOS 6. Передавайте экран по Wi-Fi или USB и используйте iPad как второй монитор.
  arm64 · установка в /var/jb
  .
  Для iPhone и iPad с rootless-джейлбрейком. Показ с iPhone до 60 кадров/с и управление Android касаниями.
