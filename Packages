@@ -87,3 +87,22 @@ Description: Прямые касания с Android, iOS и Windows без VNC �
  Системные касания на физических устройствах пока не проверены. Если ввод блокируется, доступен просмотр.
  Журнал сбоев можно выгрузить из настроек в формате .txt.
 
+Package: dev.orbit12.statusbar
+Name: Orbit12
+Version: 2.0.0~beta1
+Architecture: iphoneos-arm
+Description: Animated status bar, shortcuts and Control Center for iOS 12.
+ Choose the arc or row, arrange status icons and resize tiles in the
+ drop-down panel. Configure in Settings > Orbit12. Respring to apply.
+Maintainer: Orbit12
+Author: Orbit12
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 12.0), firmware (<< 13.0), preferenceloader
+Installed-Size: 232
+Filename: ./Orbit12_2.0.0-beta1_iphoneos-arm.deb
+Size: 72926
+MD5sum: 30538878cbe89e10378c1d161acd9d68
+SHA1: ad255131db19c92c32b5ca6dc55f14c26686c8eb
+SHA256: 49f1af885e2604c5bee02d711a54abd82ba6e0d80c91054dec91451ee35830ff
+
