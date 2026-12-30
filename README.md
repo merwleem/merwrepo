@@ -13,6 +13,7 @@ https://merwleem.github.io/merwrepo/
 
 ## Сейчас в репозитории
 
+- **[Orbit12 3.0 Beta 1](https://merwleem.github.io/merwrepo/Orbit12_3.0.0-beta1_iphoneos-arm.deb)** — iOS 12, rootful, arm64, PreferenceLoader. Дуга, шесть ярлыков, отдельное место справа в совместимых приложениях и настройка штатного Пункта управления. Экспериментальная сборка для SpringBoard и приложений UIKit. На устройстве не проверена. После установки выполните Respring.
 - **[Orbit12 2.0 Beta 1](https://merwleem.github.io/merwrepo/Orbit12_2.0.0-beta1_iphoneos-arm.deb)** — iOS 12, rootful, arm64, PreferenceLoader. Анимированный статус-бар, боковые ярлыки и настраиваемый Пункт управления. После установки выполните Respring. На физическом устройстве сборка пока не проверена.
 
 - **[flowly 2.19.7 · Legacy · iOS 6–10](https://merwleem.github.io/merwrepo/ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb)** — Rootful · armv7 и arm64. Стиль iOS 6, 10 пар устройств на главной и новые значки журнала. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
