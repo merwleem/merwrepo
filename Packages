@@ -126,3 +126,23 @@ MD5sum: 50b04533825f65adc99e8e08fd88a4d3
 SHA1: 24e234542f8b1724396f6d79fdd8f29c38f88c5d
 SHA256: 503888c8cf567083566f0b2c719cca68e90f4eaf487bc4129915b61aefe549bf
 
+Package: dev.orbit12.statusbar
+Name: Orbit12
+Version: 3.0.0~beta2
+Architecture: iphoneos-arm
+Description: Orbit12 - animated arc and adaptive shortcuts for iOS 12.
+ Updated motion and in-app double tap. Skips Settings window changes.
+ Experimental arm64 build for iOS 12.
+ Configure in Settings > Orbit12. Respring after installation.
+Maintainer: Orbit12
+Author: Orbit12
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 12.0), firmware (<< 13.0), preferenceloader
+Installed-Size: 328
+Filename: ./Orbit12_3.0.0-beta2_iphoneos-arm.deb
+Size: 92606
+MD5sum: e42e3307d4686dfd2ac3d508facbd5cd
+SHA1: d718d2aa0ee35ed6c0954173da904384a0662e71
+SHA256: 4acebd0dacd5ba3ca787e101de7ca196b82e683e2091b87733cdba07028a26ba
+

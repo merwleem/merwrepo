@@ -13,6 +13,7 @@ https://merwleem.github.io/merwrepo/
 
 ## Сейчас в репозитории
 
+- **[Orbit12 3.0 Beta 2](https://merwleem.github.io/merwrepo/Orbit12_3.0.0-beta2_iphoneos-arm.deb)** — iOS 12, rootful, arm64, PreferenceLoader. Двойное касание по всей строке в приложениях и более плавные переходы. Для устранения сбоя при запуске «Настроек» в этом приложении отключены дуга и панель. Экспериментальная сборка для SpringBoard и приложений UIKit. На устройстве не проверена. После установки выполните Respring.
 - **[Orbit12 3.0 Beta 1](https://merwleem.github.io/merwrepo/Orbit12_3.0.0-beta1_iphoneos-arm.deb)** — iOS 12, rootful, arm64, PreferenceLoader. Дуга, шесть ярлыков, отдельное место справа в совместимых приложениях и настройка штатного Пункта управления. Экспериментальная сборка для SpringBoard и приложений UIKit. На устройстве не проверена. После установки выполните Respring.
 - **[Orbit12 2.0 Beta 1](https://merwleem.github.io/merwrepo/Orbit12_2.0.0-beta1_iphoneos-arm.deb)** — iOS 12, rootful, arm64, PreferenceLoader. Анимированный статус-бар, боковые ярлыки и настраиваемый Пункт управления. После установки выполните Respring. На физическом устройстве сборка пока не проверена.
 
