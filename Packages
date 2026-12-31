@@ -15,27 +15,26 @@ SHA256: 32c9540af52bee05d29bee07976d50f9a51b40492df7fde94811cf07aa3e2d45
 Description: iOS 13 style volume HUD for iOS 12 (arm64)
 
 Package: ru.merwleem.flowly.legacy
-Name: flowly 2.19.7 · Legacy · iOS 6–10
-Version: 2.19.7-2
+Name: flowly 2.19.16 · Legacy · iOS 6–10
+Version: 2.19.16-1
 Architecture: iphoneos-arm
 Maintainer: merwleem
 Author: merwleem
 Section: Multimedia
 Depends: firmware (>= 6.0), firmware (<< 11.0)
-Installed-Size: 6412
 Icon: https://merwleem.github.io/merwrepo/flowly-legacy-2.19.7.png
 Homepage: https://github.com/merwleem/flowly
-Filename: ./ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb
-Size: 3082878
-MD5sum: c19a735bcaba85c4668032845a0abdd2
-SHA1: 2470cf29516d49caf90f79a96575a5cc59795b9a
-SHA256: d87520e22204076315fd391c3713753cf2a26e484bd6daf1bf75ed0cbf35f259
-Description: Стиль iOS 6, 10 пар устройств на главной и новые значки журнала. Смотрите экран ПК по Wi-Fi или USB и управляйте Android по Wi-Fi.
+Installed-Size: 6432
+Filename: ./ru.merwleem.flowly.legacy_2.19.16-1_iphoneos-arm.deb
+Size: 3084752
+MD5sum: 17adf03df0a0bf2b2ad74a9fdd66a691
+SHA1: 724931762bd22a9ef98f966518bef5288ea54165
+SHA256: bc38ba7c080168d775e50e333aee3486fdf29c15322798a2b20f0b3e7f9843f7
+Description: Приём экрана по Wi-Fi с Android. Если порт 42781 занят, Legacy автоматически находит резервный порт.
  Rootful · armv7 и arm64
  .
- На iPad 3 доступен облегчённый режим второго монитора для Windows. Legacy не передаёт собственный экран. Для старых iOS установите flowly 2.19.4 на Android.
- Для второго монитора в Windows нужен Virtual Display Driver.
- Журнал сбоев можно выгрузить из настроек в формате .txt.
+ Для резервного подключения установите flowly 2.19.16 или новее на Android и на iPad. Выберите телефон или введите его IP, затем код из шести цифр.
+ Для режима второго монитора в Windows нужен Virtual Display Driver.
 
 Package: ru.merwleem.flowly
 Name: flowly 2.19.10 · iOS 10+ · Rootful

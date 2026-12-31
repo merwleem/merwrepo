@@ -5,11 +5,11 @@ Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: merwrepo - Sileo and Cydia source
-Date: Thu, 31 Dec 2026 04:19:32 GMT
+Date: Thu, 31 Dec 2026 12:01:25 GMT
 MD5Sum:
-  08e09b8e96c538d685b9b5a15321ea50 7783 Packages
-  7e785a9363ca5ab63920634e5580ad67 2661 Packages.gz
-  ef1acf9cce0a2bc5fad31a0c3985c4ab 2751 Packages.bz2
+  1b091f31592f8ee5b67e758163e6f6ad 7643 Packages
+  4c8f3af4c235ac48efef1ab1f8740e4a 2664 Packages.gz
+  f9e056f6dc7c36db90efb1d3dc29f0df 2758 Packages.bz2
   96f074e532ab161ac459e1996d44bc15 25510 com.local.ios13volumehud_1.9.5_iphoneos-arm.deb
   25e6c7acdbf9ed537739cf8f5f005880 9836 CydiaIcon.png
   1d914707e9a2d4b33988325ef826d6ae 37442 CydiaIcon@2x.png
@@ -22,7 +22,7 @@ MD5Sum:
   d4e5dac20c8cacd91b61390cd3d4bfa1 86508 Assets/icon@3x.png
   65d5af970a8ea8dd5ebbc2fda0f11e37 6588 flowly-2.19.7.png
   dda72913226226725130377330233953 68269 flowly-legacy-2.19.7.png
-  c19a735bcaba85c4668032845a0abdd2 3082878 ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb
+  17adf03df0a0bf2b2ad74a9fdd66a691 3084752 ru.merwleem.flowly.legacy_2.19.16-1_iphoneos-arm.deb
   01dd5deb9f1aa2359244e7ea15baff7b 2958642 ru.merwleem.flowly_2.19.10-2_iphoneos-arm.deb
   fe5b7a1fb3523f5f762c410f523434ce 2958580 ru.merwleem.flowly_2.19.10-2_iphoneos-arm64.deb
   30538878cbe89e10378c1d161acd9d68 72926 Orbit12_2.0.0-beta1_iphoneos-arm.deb
@@ -30,9 +30,9 @@ MD5Sum:
   e42e3307d4686dfd2ac3d508facbd5cd 92606 Orbit12_3.0.0-beta2_iphoneos-arm.deb
   5e898e07b0432d4fbbb2ceddf6928511 81224 Orbit12_3.0.0-beta3_iphoneos-arm.deb
 SHA1:
-  bb9939733ede0bc2c60d7813aa1219b4c448d52e 7783 Packages
-  c617ea40669ae8bf9cb2a54618064da23837b602 2661 Packages.gz
-  88fe3808b5e9a85705df103dc9bc7c69c0371208 2751 Packages.bz2
+  816928883324ecf7966d82e6b14d59042bdb9de4 7643 Packages
+  2b8c924acdae01e3e8ace4df3e9f9505962efe5e 2664 Packages.gz
+  4022a96c3e80ec50c02968c0d249db25875d0187 2758 Packages.bz2
   60d5efd533a4991a869b94d93e43cf2886696fee 25510 com.local.ios13volumehud_1.9.5_iphoneos-arm.deb
   6480cfd871b4e62d06d2ae6534e5c38cd51d6b88 9836 CydiaIcon.png
   e49ca25a37af44fdebbc0151a9c1d2ab093fe612 37442 CydiaIcon@2x.png
@@ -45,7 +45,7 @@ SHA1:
   6390c68b89d5a1b51a1384c5944572e93ca43eba 86508 Assets/icon@3x.png
   aff12b16b69795b6bc15aafa0fb9a8708c4965fe 6588 flowly-2.19.7.png
   bcff890b1663d41b3d15a7918511128f2efd4150 68269 flowly-legacy-2.19.7.png
-  2470cf29516d49caf90f79a96575a5cc59795b9a 3082878 ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb
+  724931762bd22a9ef98f966518bef5288ea54165 3084752 ru.merwleem.flowly.legacy_2.19.16-1_iphoneos-arm.deb
   209ac360674c226d5407fa99a523f71212de2cc6 2958642 ru.merwleem.flowly_2.19.10-2_iphoneos-arm.deb
   2e84929b8ed7bc328e5c7f8148e991a3b03979fc 2958580 ru.merwleem.flowly_2.19.10-2_iphoneos-arm64.deb
   ad255131db19c92c32b5ca6dc55f14c26686c8eb 72926 Orbit12_2.0.0-beta1_iphoneos-arm.deb
@@ -53,9 +53,9 @@ SHA1:
   d718d2aa0ee35ed6c0954173da904384a0662e71 92606 Orbit12_3.0.0-beta2_iphoneos-arm.deb
   5c3093a1c12ac5a758e37703fa9cecd256106d86 81224 Orbit12_3.0.0-beta3_iphoneos-arm.deb
 SHA256:
-  c4c7130b49c425d234dd5774fdee5fb584302813148deeb56327933da20ab33d 7783 Packages
-  bfa0b450ce5556104be5a552431a49e77a575d122d30135272f5b0f6f43ab41c 2661 Packages.gz
-  141d52fd8ac3ca6276395d25fbf6e238590363152fab84941a883ba6b53d58d9 2751 Packages.bz2
+  6a5b4ad5f5fbd0ee52eb81828770537b2e63ae476442f3b99be7ae209effebdf 7643 Packages
+  93c135cab66a970185e74e1231fc476ebfc8f8c445f0b44002d23dfbe95aec90 2664 Packages.gz
+  601d58fd2f4b18f9392c596025d31abf6c37e18cea24a9fd20011a512dbc5fad 2758 Packages.bz2
   32c9540af52bee05d29bee07976d50f9a51b40492df7fde94811cf07aa3e2d45 25510 com.local.ios13volumehud_1.9.5_iphoneos-arm.deb
   cfee7cee213e71ec42efc79a60bfbd1ef073aa893e10d4cf912b53f20200f6a1 9836 CydiaIcon.png
   9fce8b2ca9fb11cb384e6b7dee3c843bae5accf7842c5e41f45276c24b1976f8 37442 CydiaIcon@2x.png
@@ -68,7 +68,7 @@ SHA256:
   8d5aeb2f474cb1eca4022f215fd6fd453cfe38c4cfa480ab5fd61085f096a06e 86508 Assets/icon@3x.png
   4d13cc8711493e58cb1f45122913cb6a1fca63b4cee257addcb5a60cd1063c5e 6588 flowly-2.19.7.png
   d099806ff2b6cb27f4f34e06d21e160c937280c77beb635681e5494098a01433 68269 flowly-legacy-2.19.7.png
-  d87520e22204076315fd391c3713753cf2a26e484bd6daf1bf75ed0cbf35f259 3082878 ru.merwleem.flowly.legacy_2.19.7-2_iphoneos-arm.deb
+  bc38ba7c080168d775e50e333aee3486fdf29c15322798a2b20f0b3e7f9843f7 3084752 ru.merwleem.flowly.legacy_2.19.16-1_iphoneos-arm.deb
   cf74a8c0c27b8e997715b9137f6f935ca68124f24c3ec4db2bb9f11d496216bf 2958642 ru.merwleem.flowly_2.19.10-2_iphoneos-arm.deb
   5d0aa5ab4818c3bb8ef3868e34df5baa9e30ce89171afdfd9f22764824dee3fb 2958580 ru.merwleem.flowly_2.19.10-2_iphoneos-arm64.deb
   49f1af885e2604c5bee02d711a54abd82ba6e0d80c91054dec91451ee35830ff 72926 Orbit12_2.0.0-beta1_iphoneos-arm.deb
