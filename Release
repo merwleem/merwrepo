@@ -5,11 +5,11 @@ Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: merwrepo - Sileo and Cydia source
-Date: Thu, 31 Dec 2026 02:37:52 GMT
+Date: Thu, 31 Dec 2026 04:19:32 GMT
 MD5Sum:
-  99ae7f5c5c48dd3b663dcf19b550ec9d 7070 Packages
-  4a2de8aec1fec13091e9c57fd1fae5fd 2481 Packages.gz
-  2f10f04a643c98e7e63d06613e8aef96 2562 Packages.bz2
+  08e09b8e96c538d685b9b5a15321ea50 7783 Packages
+  7e785a9363ca5ab63920634e5580ad67 2661 Packages.gz
+  ef1acf9cce0a2bc5fad31a0c3985c4ab 2751 Packages.bz2
   96f074e532ab161ac459e1996d44bc15 25510 com.local.ios13volumehud_1.9.5_iphoneos-arm.deb
   25e6c7acdbf9ed537739cf8f5f005880 9836 CydiaIcon.png
   1d914707e9a2d4b33988325ef826d6ae 37442 CydiaIcon@2x.png
@@ -28,10 +28,11 @@ MD5Sum:
   30538878cbe89e10378c1d161acd9d68 72926 Orbit12_2.0.0-beta1_iphoneos-arm.deb
   50b04533825f65adc99e8e08fd88a4d3 89646 Orbit12_3.0.0-beta1_iphoneos-arm.deb
   e42e3307d4686dfd2ac3d508facbd5cd 92606 Orbit12_3.0.0-beta2_iphoneos-arm.deb
+  5e898e07b0432d4fbbb2ceddf6928511 81224 Orbit12_3.0.0-beta3_iphoneos-arm.deb
 SHA1:
-  5e19b6c93b15ace61a375f0708512afb49432d1f 7070 Packages
-  2fecbaf752c029692677ac05222e79ce28113aa1 2481 Packages.gz
-  4e541179e2ec88765e1b71a453e2c9b87d3bb4a5 2562 Packages.bz2
+  bb9939733ede0bc2c60d7813aa1219b4c448d52e 7783 Packages
+  c617ea40669ae8bf9cb2a54618064da23837b602 2661 Packages.gz
+  88fe3808b5e9a85705df103dc9bc7c69c0371208 2751 Packages.bz2
   60d5efd533a4991a869b94d93e43cf2886696fee 25510 com.local.ios13volumehud_1.9.5_iphoneos-arm.deb
   6480cfd871b4e62d06d2ae6534e5c38cd51d6b88 9836 CydiaIcon.png
   e49ca25a37af44fdebbc0151a9c1d2ab093fe612 37442 CydiaIcon@2x.png
@@ -50,10 +51,11 @@ SHA1:
   ad255131db19c92c32b5ca6dc55f14c26686c8eb 72926 Orbit12_2.0.0-beta1_iphoneos-arm.deb
   24e234542f8b1724396f6d79fdd8f29c38f88c5d 89646 Orbit12_3.0.0-beta1_iphoneos-arm.deb
   d718d2aa0ee35ed6c0954173da904384a0662e71 92606 Orbit12_3.0.0-beta2_iphoneos-arm.deb
+  5c3093a1c12ac5a758e37703fa9cecd256106d86 81224 Orbit12_3.0.0-beta3_iphoneos-arm.deb
 SHA256:
-  d9203e3bfdfc2ee1ab4fa122a2b7ec546acafbd395d9f88323aeb14b7252dc95 7070 Packages
-  14f53d6db3991cb7d727d8d5d01055e65971baed4f438d401bb45ef3a1593fa6 2481 Packages.gz
-  f8e2eb3304f262a5814d5f1714f551cb70e37ec336759781427dbd540b621370 2562 Packages.bz2
+  c4c7130b49c425d234dd5774fdee5fb584302813148deeb56327933da20ab33d 7783 Packages
+  bfa0b450ce5556104be5a552431a49e77a575d122d30135272f5b0f6f43ab41c 2661 Packages.gz
+  141d52fd8ac3ca6276395d25fbf6e238590363152fab84941a883ba6b53d58d9 2751 Packages.bz2
   32c9540af52bee05d29bee07976d50f9a51b40492df7fde94811cf07aa3e2d45 25510 com.local.ios13volumehud_1.9.5_iphoneos-arm.deb
   cfee7cee213e71ec42efc79a60bfbd1ef073aa893e10d4cf912b53f20200f6a1 9836 CydiaIcon.png
   9fce8b2ca9fb11cb384e6b7dee3c843bae5accf7842c5e41f45276c24b1976f8 37442 CydiaIcon@2x.png
@@ -72,3 +74,4 @@ SHA256:
   49f1af885e2604c5bee02d711a54abd82ba6e0d80c91054dec91451ee35830ff 72926 Orbit12_2.0.0-beta1_iphoneos-arm.deb
   503888c8cf567083566f0b2c719cca68e90f4eaf487bc4129915b61aefe549bf 89646 Orbit12_3.0.0-beta1_iphoneos-arm.deb
   4acebd0dacd5ba3ca787e101de7ca196b82e683e2091b87733cdba07028a26ba 92606 Orbit12_3.0.0-beta2_iphoneos-arm.deb
+  4219c420c7fd5241b73fa5a5d05b8db22840637e935322966ac4511ade0a051a 81224 Orbit12_3.0.0-beta3_iphoneos-arm.deb
